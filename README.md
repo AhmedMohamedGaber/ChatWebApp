@@ -298,7 +298,6 @@ If you have any questions or need help, feel free to:
 
 - 📧 Email: [Contact through LinkedIn](https://www.linkedin.com/in/ahmed-mohamed-gaber-65bb39238/)
 - 🐛 [Open an Issue](https://github.com/AhmedMohamedGaber/ChatWebApp/issues)
-- 💬 [Start a Discussion](https://github.com/AhmedMohamedGaber/ChatWebApp/discussions)
 
 ---
 
